@@ -31,9 +31,9 @@
 
 ## Tailwind CSS v4
 
-**CRITICAL**: We are using Tailwind CSS v4, which uses CSS-based configuration.
+We use Tailwind CSS v4, which uses CSS-based configuration.
 
-- **DO NOT** create `tailwind.config.ts` or `tailwind.config.js` files (those are for v3)
+- Don't create `tailwind.config.ts` or `tailwind.config.js` files (those are for v3)
 - All theme configuration must be done in CSS using the `@theme` directive in `src/app/globals.css`
 - Use CSS custom properties for colors, spacing, etc.
 - No JavaScript-based config allowed
